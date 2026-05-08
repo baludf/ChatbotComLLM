@@ -1,0 +1,22 @@
+# Interface
+streamlit>=1.28.0
+
+# LangChain (nova stack)
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+
+# Vector store
+chromadb
+
+# Embeddings / modelos locais
+sentence-transformers
+torch
+
+# Leitura de documentos .docx
+docx2txt
+python-docx
+
+# Utilitários
+numpy<2.0
